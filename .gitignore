@@ -1,0 +1,37 @@
+# Large model files - re-download per README, never commit
+*.gguf
+*.onnx
+*.bin
+
+# Python / runtime junk
+.venv/
+__pycache__/
+*.pyc
+
+# Audio output & logs
+*.wav
+logs/
+*.log
+
+# Secrets - never commit real credentials
+.env
+service.json
+auth.json
+credentials*
+
+# Chat / session history
+.history/
+sessions/
+storage/
+rag/lancedb/
+
+# Node junk
+node_modules/
+
+# Home-only bulky folders (voice models, RAG DB)
+home/Voices/*.onnx
+home/Voices/*.bin
+home/rag/lancedb/
+
+# Personal memory (if you fill it in)
+memory/home-memory.md

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai",
+  "provider": {},
+  "model": "",
+  "mcp": {},
+  "instructions": [
+    "AGENTS.md",
+    "memory/home-memory.md"
+  ]
+}
